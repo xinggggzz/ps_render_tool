@@ -5,10 +5,9 @@
 import hashlib
 import subprocess
 import os
-import json
 
-# 密钥从环境变量读取，默认值仅用于开发测试
-SECRET_KEY = os.environ.get("PSPRO_SECRET_KEY", "PSPRO_DEV_KEY")
+# 开发者密钥（请勿泄露）
+SECRET_KEY = "PSPRO_RENDER_2026_SECRET"
 
 
 class AuthManager:
@@ -64,7 +63,7 @@ class AuthManager:
     
     @staticmethod
     def save_license(code):
-        """保存激活码到用户目录"""
+        """保存激活码"""
         try:
             config_dir = os.path.join(os.environ['APPDATA'], 'PsProRenderPro')
             os.makedirs(config_dir, exist_ok=True)
