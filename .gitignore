@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.installed.cfg
+
+# Virtual Environments
+env/
+venv/
+ENV/
+.venv/
+
+# Build & Distribution
+build/
+dist/
+*.manifest
+*.spec
+*.spec.bak
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Project Specific
+output/
+config.json
+activation_records.txt
+*.psd
+*.psb
+*.log
+license.dat
+
+# Nuitka Build
+*.build/
+*.onefile-build/
+*.dist/
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+~$*
