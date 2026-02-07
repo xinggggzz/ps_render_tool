@@ -22,7 +22,7 @@ class WatermarkBatchPage(QWidget):
         header_v = QVBoxLayout()
         title = QLabel("批量贴膜")
         title.setStyleSheet("font-size: 26px; font-weight: bold; color: #1e293b;")
-        subtitle = QLabel("为头像批量添加水印，支持AI智能去除原水印")
+        subtitle = QLabel("为头像批量添加水印，支持AI智能人脸避让")
         subtitle.setStyleSheet(f"font-size: 13px; color: {self.c['text_muted']}; margin-bottom: 10px;")
         header_v.addWidget(title)
         header_v.addWidget(subtitle)

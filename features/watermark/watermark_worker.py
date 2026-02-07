@@ -52,7 +52,9 @@ class WatermarkWorker(QThread):
                 self.item_finished.emit(idx, res)
 
             except Exception as e:
-                print(f"Error processing {avatar_file}: {e}")
+                import traceback
+                traceback.print_exc()
+                self.status.emit(f"处理失败: {os.path.basename(avatar_file)}")
                 self.item_finished.emit(idx, False)
 
         self.finished_all.emit(total, success_count)

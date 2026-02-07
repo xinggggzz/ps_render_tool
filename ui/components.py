@@ -25,7 +25,7 @@ class DropLineEdit(QLineEdit):
                 is_dir = os.path.isdir(p)
                 is_valid_file = os.path.isfile(p) and (not self.extensions or p.lower().endswith(tuple(self.extensions)))
                 
-                if (is_dir and not self.extensions) or is_valid_file:
+                if is_dir or is_valid_file:
                     self.setText(p)
                     event.acceptProposedAction()
                     return
